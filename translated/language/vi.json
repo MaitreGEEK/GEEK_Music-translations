@@ -35,7 +35,6 @@
 	"surroundingDescription": "Simulates a surround sound effect",
 	"pulsatorDescription": "Pulsates the audio from left to right",
 	"subBoostDescription": "Boosts the sub-bass frequencies",
-	"effectlistDescription": "Show the effect list and their descriptions",
 	"chorusDescription": "Adds a chorus effect to the audio",
 	"karaokeDescription": "Reduces the vocal frequencies for a karaoke effect",
 	"sofaDescription": "Chỉnh âm thanh tương thích với tai nghe nhét tai/chụp tai",
@@ -49,6 +48,7 @@
 	"8bitDescription": "Applies a retro 8-bit style audio crush effect",
 	"caveDescription": "Simulates a large cave reverb with a long echo",
 	"clearEffectDescription": "Xóa toàn bộ hiệu ứng âm thanh",
+	"effectlistDescription": "Show the effect list and their descriptions",
 	"filterExample": "Cách dùng: /filter effect:<Loại hiệu ứng>",
 	"pleaseJoinChannel": "Bạn cần vào một kênh thoại trước đã",
 	"noQueue": "Hiện không có bài nhạc nào đang phát",
@@ -108,7 +108,7 @@
 	"noRadio": "Xem ra mình chẳng tìm được đài radio nào khớp mục tiêu tìm '{query}' của bạn...",
 	"joinedChannel": "Đã kết nối vào {voiceChannel} {noteemoji}, tin nhắn sẽ gửi tại {textChannel}",
 	"byUser": "Người yêu cầu: {user}",
-	"noSongFound": "Không tìm thấy bài nhạc nào hết",
+	"noSongFound": "The bot couldn't find any results for the URL or title you entered. This is very likely an error, please open a ticket by explicitly stating the URL or title used so that we can make it work quickly! If this persists, it might be because the API is down - check via the `/pong` command",
 	"removeDescription": "Xóa bài nhạc khỏi hàng chờ phát",
 	"positionDescription": "Thứ tự trong hàng chờ phát",
 	"removeExample": "Cách dùng: /remove position:<Số thứ tự trong hàng chờ phát>",
@@ -289,7 +289,7 @@
 	"invalidJsonFormat": "Định dạng tệp JSON không hợp lệ",
 	"appleMusicError": "Không thể tải bài nhạc từ Apple Music. Có thể bạn đã điền sai địa chỉ url, hoặc hệ thống không lấy được dữ liệu. Hãy kiểm tra lại liên kết và thử lại nhé",
 	"autoplayDescription": "Tự động phát nhạc liên tục liên quan chủ đề bạn chọn, và tự làm mới sau mỗi bài đã phát hoặc bỏ qua",
-	"couldNotJoinChannel": "Bot không thể vào kênh thoại của bạn trong lúc này. Hãy đảm bảo bot có quyền kết nối và phát âm thanh, sau đó thử lại. Nếu sự cố vẫn tiếp diễn, hãy thử chuyển sang kênh thoại khác hoặc mời lại bot vào phòng chat",
+	"couldNotJoinChannel": "The bot couldn't join your voice channel in time. This is usually due to temporary connection issues or server problems from the bot. You can try:\n\n• Waiting a few minutes and trying again\n• Changing the voice channel region if possible\n• Opening a ticket if the problem persists\n\nThis typically resolves itself automatically, but please let us know if it continues to occur",
 	"noSimilareFound": "Không tìm ra bài nhạc nào tương tự bài bạn vừa gửi",
 	"AMplEmpty": "Danh sách phát Apple Music bạn vừa đưa không có bài nhạc nào hết",
 	"tidalNotFound": "Không thể tìm thấy gì trên Tidal từ địa chỉ url bạn cung cấp",
@@ -328,5 +328,7 @@
 	"disableWarnAudio": "Nhấn để bỏ qua và không nhận tiếp thông báo này về sau",
 	"disableEndmessage": "Nhấn để tắt thông báo này",
 	"cannotJoinNoGuild": "Bot không thể vào kênh vì hình như bạn đâu phải người trong Bang hội. Hãy dùng ứng dụng này như bot trong Bang hội (sẽ cần mời bot vào phòng chat)",
-	"documentationLink": "Documentation link"
+	"documentationLink": "Documentation link",
+	"convertDescription": "Convert a song to another streaming platform",
+	"noSourceFound": "The bot couldn't find an audio source for the song you requested. Please try again with a different platform or use one of these solutions:\n\n• Use files\n• Try another link (from another platform)\n• If this persists, create a ticket\n\nMore information about this issue can be found in our [documentation]({documentationLink})"
 }

@@ -35,7 +35,6 @@
 	"surroundingDescription": "Simule un effet sonore surround",
 	"pulsatorDescription": "Pulse l'audio de gauche à droite",
 	"subBoostDescription": "Améliore les fréquences des sous-basses",
-	"effectlistDescription": "Afficher la liste des effets et leurs descriptions",
 	"chorusDescription": "Ajoute un effet de chœur à l'audio",
 	"karaokeDescription": "Réduit les fréquences vocales pour un effet de karaoké",
 	"sofaDescription": "Simule un environnement d'écoute en utilisant la couche de convolution SOFA",
@@ -49,6 +48,7 @@
 	"8bitDescription": "Applique un effet de broyage audio de style rétro 8 bits",
 	"caveDescription": "Simule une réverbération de grotte avec un long écho",
 	"clearEffectDescription": "Supprime tous les effets audio actifs",
+	"effectlistDescription": "Afficher la liste des effets et leurs descriptions",
 	"filterExample": "Utilisation : /filtre effet:<Filtre>",
 	"pleaseJoinChannel": "Veuillez d'abord rejoindre un salon vocal",
 	"noQueue": "Rien n'est en cours de lecture",
@@ -108,7 +108,7 @@
 	"noRadio": "Aucune station de radio n'a été trouvée pour \"{query}\" en recherchant.",
 	"joinedChannel": "J'ai rejoint {voiceChannel} {noteemoji} lié à {textChannel}",
 	"byUser": "Par : {user}",
-	"noSongFound": "Aucune piste trouvée",
+	"noSongFound": "Le bot n'a trouvé aucun résultat pour l'URL ou le titre que vous avez saisi. Ceci est très probablement une erreur, veuillez ouvrir un ticket en précisant explicitement l'URL ou le titre utilisé pour que nous puissions le faire fonctionner rapidement ! Si cela persiste, c'est peut-être parce que l'API est en panne - vérifiez via la commande `/pong`",
 	"removeDescription": "Retirer une piste de la liste de lecture",
 	"positionDescription": "La position de l'élément",
 	"removeExample": "Utilisation : /retirer position:<Position>",
@@ -289,7 +289,7 @@
 	"invalidJsonFormat": "Le format du fichier JSON est invalide",
 	"appleMusicError": "Impossible de charger la piste depuis Apple Music. Le lien est peut-être invalide ou le service de téléchargement a renvoyé un résultat vide. Veuillez vérifier et réessayer",
 	"autoplayDescription": "Joue un flux de pistes liées à votre entrée qui se met à jour après la fin de chaque",
-	"couldNotJoinChannel": "Le bot n'a pas pu rejoindre votre salon vocal à temps. Assurez-vous qu'il ait la permission de se connecter et de parler, puis réessayez. Si le problème persiste, essayez de vous déplacer sur un autre vocal ou de réinviter le bot",
+	"couldNotJoinChannel": "Le bot n'a pas pu rejoindre votre vocal à temps. Cela est généralement dû à des problèmes de connexion temporaire ou à des problèmes de serveur du bot. Vous pouvez essayer :\n\n• Attendre quelques minutes et réessayer\n• Changer la région du canal vocal si possible\n• Ouvrir un ticket si le problème persiste\n\nCela se résout généralement automatiquement, mais faites-nous savoir si cela continue de se produire",
 	"noSimilareFound": "Aucune piste similaire n'a été trouvée pour celle que vous avez entrée",
 	"AMplEmpty": "La playlist Apple Music que vous avez entré est vide",
 	"tidalNotFound": "Impossible de trouver quelque chose sur Tidal avec ce lien",
@@ -328,5 +328,7 @@
 	"disableWarnAudio": "Cliquez pour ignorer ce message",
 	"disableEndmessage": "Cliquez ici pour désactiver ce message",
 	"cannotJoinNoGuild": "Le bot n'a pas pu rejoindre le vocal, apparemment vous n'êtes pas dans un serveur, veuillez utiliser cette application comme bot dans un Serveur (Vous devez l'ajouter au serveur)",
-	"documentationLink": "Lien vers la documentation"
+	"documentationLink": "Lien vers la documentation",
+	"convertDescription": "Convertir une chanson dans une autre plateforme de streaming",
+	"noSourceFound": "Le bot n'a pas pu trouver de source audio pour la piste que vous avez demandé. Veuillez réessayer avec une plateforme différente ou utiliser une de ces solutions :\n\n• Jouer des fichiers\n• Essayer avec un autre lien (à partir d'une autre plateforme)\n• Et si cela persiste, créer un ticket\n\nVous pourrez trouver plus d'informations sur ce problème dans la [documentation]({documentationLink})"
 }
