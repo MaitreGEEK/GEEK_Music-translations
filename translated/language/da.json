@@ -35,7 +35,6 @@
 	"surroundingDescription": "Simulates a surround sound effect",
 	"pulsatorDescription": "Pulsates the audio from left to right",
 	"subBoostDescription": "Boosts the sub-bass frequencies",
-	"effectlistDescription": "Show the effect list and their descriptions",
 	"chorusDescription": "Adds a chorus effect to the audio",
 	"karaokeDescription": "Reduces the vocal frequencies for a karaoke effect",
 	"sofaDescription": "Makes audio suitable for earphones/headphones",
@@ -49,6 +48,7 @@
 	"8bitDescription": "Applies a retro 8-bit style audio crush effect",
 	"caveDescription": "Simulates a large cave reverb with a long echo",
 	"clearEffectDescription": "Removes all filters",
+	"effectlistDescription": "Show the effect list and their descriptions",
 	"filterExample": "Usage: /filter effect:<Filter>",
 	"pleaseJoinChannel": "Please join a Voice Channel first",
 	"noQueue": "Nothing's currently playing",
@@ -108,7 +108,7 @@
 	"noRadio": "It seems I couldn't find any radio stations while searching for '{query}'...",
 	"joinedChannel": "Joined {voiceChannel} {noteemoji} bound {textChannel}",
 	"byUser": "By: {user}",
-	"noSongFound": "No song found",
+	"noSongFound": "The bot couldn't find any results for the URL or title you entered. This is very likely an error, please open a ticket by explicitly stating the URL or title used so that we can make it work quickly! If this persists, it might be because the API is down - check via the `/pong` command",
 	"removeDescription": "Remove song from the queue",
 	"positionDescription": "The element's position",
 	"removeExample": "Usage: /remove position:<Queue Position>",
@@ -289,7 +289,7 @@
 	"invalidJsonFormat": "The JSON file format is invalid",
 	"appleMusicError": "Couldn’t load the Apple Music song. The link might be invalid, or the download service returned an empty result. Please check and retry",
 	"autoplayDescription": "Plays an endless stream of songs related to your input, auto-updating after each track ends or skips",
-	"couldNotJoinChannel": "The bot couldn’t join your voice channel in time. Make sure it has permission to connect and speak, then try again. If the problem continues, try moving to another channel or reinvite the bot",
+	"couldNotJoinChannel": "The bot couldn't join your voice channel in time. This is usually due to temporary connection issues or server problems from the bot. You can try:\n\n• Waiting a few minutes and trying again\n• Changing the voice channel region if possible\n• Opening a ticket if the problem persists\n\nThis typically resolves itself automatically, but please let us know if it continues to occur",
 	"noSimilareFound": "No similar song was found for the one you sent",
 	"AMplEmpty": "The Apple Music playlist you gave was empty",
 	"tidalNotFound": "Couldn't find anything on Tidal with that link",
@@ -328,5 +328,7 @@
 	"disableWarnAudio": "Click to ignore the message for the next times",
 	"disableEndmessage": "Click here to disable this message",
 	"cannotJoinNoGuild": "The bot couldn't join the channel, apparently, you're not in a Guild, please use this application as bot in a Guild (You need to add him to the server)",
-	"documentationLink": "Documentation link"
+	"documentationLink": "Documentation link",
+	"convertDescription": "Convert a song to another streaming platform",
+	"noSourceFound": "The bot couldn't find an audio source for the song you requested. Please try again with a different platform or use one of these solutions:\n\n• Use files\n• Try another link (from another platform)\n• If this persists, create a ticket\n\nMore information about this issue can be found in our [documentation]({documentationLink})"
 }
