@@ -35,7 +35,6 @@
 	"surroundingDescription": "Simule un effet sonore surround",
 	"pulsatorDescription": "Pulse l'audio de gauche à droite",
 	"subBoostDescription": "Améliore les fréquences des sous-basses",
-	"effectlistDescription": "Afficher la liste des effets et leurs descriptions",
 	"chorusDescription": "Ajoute un effet de chœur à l'audio",
 	"karaokeDescription": "Réduit les fréquences vocales pour un effet de karaoké",
 	"sofaDescription": "Simule un environnement d'écoute en utilisant la couche de convolution SOFA",
@@ -49,6 +48,7 @@
 	"8bitDescription": "Applique un effet de broyage audio de style rétro 8 bits",
 	"caveDescription": "Simule une réverbération de grotte avec un long écho",
 	"clearEffectDescription": "Supprime tous les effets audio actifs",
+	"effectlistDescription": "Afficher la liste des effets et leurs descriptions",
 	"filterExample": "Utilisation : /filtre effet:<Filtre>",
 	"pleaseJoinChannel": "Veuillez d'abord rejoindre un salon vocal",
 	"noQueue": "Rien n'est en cours de lecture",
@@ -108,7 +108,7 @@
 	"noRadio": "Aucune station de radio n'a été trouvée pour \"{query}\" en recherchant.",
 	"joinedChannel": "J'ai rejoint {voiceChannel} {noteemoji} lié à {textChannel}",
 	"byUser": "Par : {user}",
-	"noSongFound": "Aucune piste trouvée",
+	"noSongFound": "The bot couldn't find any results for the URL or title you entered. This is very likely an error, please open a ticket by explicitly stating the URL or title used so that we can make it work quickly! If this persists, it might be because the API is down - check via the `/pong` command",
 	"removeDescription": "Retirer une piste de la liste de lecture",
 	"positionDescription": "La position de l'élément",
 	"removeExample": "Utilisation : /retirer position:<Position>",
@@ -289,7 +289,7 @@
 	"invalidJsonFormat": "Le format du fichier JSON est invalide",
 	"appleMusicError": "Impossible de charger la piste depuis Apple Music. Le lien est peut-être invalide ou le service de téléchargement a renvoyé un résultat vide. Veuillez vérifier et réessayer",
 	"autoplayDescription": "Joue un flux de pistes liées à votre entrée qui se met à jour après la fin de chaque",
-	"couldNotJoinChannel": "Le bot n'a pas pu rejoindre votre salon vocal à temps. Assurez-vous qu'il ait la permission de se connecter et de parler, puis réessayez. Si le problème persiste, essayez de vous déplacer sur un autre vocal ou de réinviter le bot",
+	"couldNotJoinChannel": "The bot couldn't join your voice channel in time. This is usually due to temporary connection issues or server problems from the bot. You can try:\n\n• Waiting a few minutes and trying again\n• Changing the voice channel region if possible\n• Opening a ticket if the problem persists\n\nThis typically resolves itself automatically, but please let us know if it continues to occur",
 	"noSimilareFound": "Aucune piste similaire n'a été trouvée pour celle que vous avez entrée",
 	"AMplEmpty": "La playlist Apple Music que vous avez entré est vide",
 	"tidalNotFound": "Impossible de trouver quelque chose sur Tidal avec ce lien",
@@ -328,5 +328,7 @@
 	"disableWarnAudio": "Cliquez pour ignorer ce message",
 	"disableEndmessage": "Cliquez ici pour désactiver ce message",
 	"cannotJoinNoGuild": "Le bot n'a pas pu rejoindre le vocal, apparemment vous n'êtes pas dans un serveur, veuillez utiliser cette application comme bot dans un Serveur (Vous devez l'ajouter au serveur)",
-	"documentationLink": "Lien vers la documentation"
+	"documentationLink": "Lien vers la documentation",
+	"convertDescription": "Convert a song to another streaming platform",
+	"noSourceFound": "The bot couldn't find an audio source for the song you requested. Please try again with a different platform or use one of these solutions:\n\n• Use files\n• Try another link (from another platform)\n• If this persists, create a ticket\n\nMore information about this issue can be found in our [documentation]({documentationLink})"
 }
