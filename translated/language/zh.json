@@ -35,7 +35,6 @@
 	"surroundingDescription": "Simulates a surround sound effect",
 	"pulsatorDescription": "Pulsates the audio from left to right",
 	"subBoostDescription": "Boosts the sub-bass frequencies",
-	"effectlistDescription": "Show the effect list and their descriptions",
 	"chorusDescription": "Adds a chorus effect to the audio",
 	"karaokeDescription": "Reduces the vocal frequencies for a karaoke effect",
 	"sofaDescription": "讓音頻適用於耳機",
@@ -49,6 +48,7 @@
 	"8bitDescription": "Applies a retro 8-bit style audio crush effect",
 	"caveDescription": "Simulates a large cave reverb with a long echo",
 	"clearEffectDescription": "移除所有音效",
+	"effectlistDescription": "Show the effect list and their descriptions",
 	"filterExample": "用法：/filter 效果：<Filter>",
 	"pleaseJoinChannel": "請先加入語音頻道",
 	"noQueue": "目前沒有正在播放的歌曲",
@@ -108,7 +108,7 @@
 	"noRadio": "我在搜索時找不到任何電台'{query}'……",
 	"joinedChannel": "加入 {voiceChannel} {noteemoji} 綁定 {textChannel}",
 	"byUser": "由{user}",
-	"noSongFound": "未找到歌曲",
+	"noSongFound": "The bot couldn't find any results for the URL or title you entered. This is very likely an error, please open a ticket by explicitly stating the URL or title used so that we can make it work quickly! If this persists, it might be because the API is down - check via the `/pong` command",
 	"removeDescription": "從播放隊列中移除歌曲",
 	"positionDescription": "元素的位置",
 	"removeExample": "用法：/remove position:<Queue Position>",
@@ -289,7 +289,7 @@
 	"invalidJsonFormat": "JSON 檔案格式無效",
 	"appleMusicError": "無法加載 Apple Music 歌曲。連結可能無效，或下載服務返回空結果。請檢查後重試",
 	"autoplayDescription": "持續播放與您輸入內容相關的歌曲，每首曲目結束或跳過後自動更新",
-	"couldNotJoinChannel": "機器人未能及時加入您的語音頻道。請確認它具備連接及發言權限，然後重試。若問題持續，請嘗試切換至其他頻道或重新邀請該機器人",
+	"couldNotJoinChannel": "The bot couldn't join your voice channel in time. This is usually due to temporary connection issues or server problems from the bot. You can try:\n\n• Waiting a few minutes and trying again\n• Changing the voice channel region if possible\n• Opening a ticket if the problem persists\n\nThis typically resolves itself automatically, but please let us know if it continues to occur",
 	"noSimilareFound": "未找到與您發送的歌曲相似的曲目",
 	"AMplEmpty": "您提供的 Apple Music 播放清單是空的",
 	"tidalNotFound": "無法透過該連結在 Tidal 上找到任何內容",
@@ -328,5 +328,7 @@
 	"disableWarnAudio": "點擊此處將此消息加入忽略清單，今後不再顯示",
 	"disableEndmessage": "點擊此處停用此消息",
 	"cannotJoinNoGuild": "機器人無法加入頻道，顯然您尚未加入公會，請在公會中將此應用程式設為機器人（您需要將他加入服務器）",
-	"documentationLink": "文件連結"
+	"documentationLink": "文件連結",
+	"convertDescription": "Convert a song to another streaming platform",
+	"noSourceFound": "The bot couldn't find an audio source for the song you requested. Please try again with a different platform or use one of these solutions:\n\n• Use files\n• Try another link (from another platform)\n• If this persists, create a ticket\n\nMore information about this issue can be found in our [documentation]({documentationLink})"
 }
