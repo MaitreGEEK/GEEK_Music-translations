@@ -35,7 +35,6 @@
 	"surroundingDescription": "Simulates a surround sound effect",
 	"pulsatorDescription": "Pulsates the audio from left to right",
 	"subBoostDescription": "Boosts the sub-bass frequencies",
-	"effectlistDescription": "Show the effect list and their descriptions",
 	"chorusDescription": "Adds a chorus effect to the audio",
 	"karaokeDescription": "Reduces the vocal frequencies for a karaoke effect",
 	"sofaDescription": "Torna o áudio adequado para fones de ouvido",
@@ -49,6 +48,7 @@
 	"8bitDescription": "Applies a retro 8-bit style audio crush effect",
 	"caveDescription": "Simulates a large cave reverb with a long echo",
 	"clearEffectDescription": "Remover todos os filtros",
+	"effectlistDescription": "Show the effect list and their descriptions",
 	"filterExample": "Uso: /filter effect:<Filter>",
 	"pleaseJoinChannel": "Primeiro entre em um Canal de Voz",
 	"noQueue": "Nada está tocando agora",
@@ -108,7 +108,7 @@
 	"noRadio": "Parece que não consegui encontrar nenhuma estação de rádio enquanto procurava por '{query}'...",
 	"joinedChannel": "{voiceChannel} {noteemoji} vinculado com {textChannel}",
 	"byUser": "Por: {user}",
-	"noSongFound": "Nenhuma música encontrada",
+	"noSongFound": "The bot couldn't find any results for the URL or title you entered. This is very likely an error, please open a ticket by explicitly stating the URL or title used so that we can make it work quickly! If this persists, it might be because the API is down - check via the `/pong` command",
 	"removeDescription": "Remover música da fila",
 	"positionDescription": "A posição do elemento",
 	"removeExample": "Uso: /remove posição:<Queue Position>",
@@ -289,7 +289,7 @@
 	"invalidJsonFormat": "O formato de arquivo JSON é inválido",
 	"appleMusicError": "Não foi possível carregar a música do Apple Music. O link pode ser inválido ou o serviço download retornou um resultado vazio. Por favor, verifique e tente novamente",
 	"autoplayDescription": "Toca lista infinita de músicas relacionadas, atualiza automaticamente a cada faixa",
-	"couldNotJoinChannel": "O bot não pôde se juntar ao seu canal de voz a tempo. Verifique se ele tem permissão para se conectar e falar e depois tente novamente. Se o problema continuar, tente se mover para outro canal ou convide o bot novamente",
+	"couldNotJoinChannel": "The bot couldn't join your voice channel in time. This is usually due to temporary connection issues or server problems from the bot. You can try:\n\n• Waiting a few minutes and trying again\n• Changing the voice channel region if possible\n• Opening a ticket if the problem persists\n\nThis typically resolves itself automatically, but please let us know if it continues to occur",
 	"noSimilareFound": "Não foi encontrada nenhuma música semelhante à que você enviou",
 	"AMplEmpty": "A playlist do Apple Music fornecida estava vazia",
 	"tidalNotFound": "Não foi possível encontrar nada no Tidal com este link",
@@ -328,5 +328,7 @@
 	"disableWarnAudio": "Clique para ignorar a mensagem das próximas vezes",
 	"disableEndmessage": "Clique aqui para ocultar essa mensagem",
 	"cannotJoinNoGuild": "O bot não pôde entrar no canal. Parece que você não está em uma Guilda. Por favor, use este aplicativo como bot em uma Guilda (você precisa adicioná-lo ao servidor)",
-	"documentationLink": "Link documentação"
+	"documentationLink": "Link documentação",
+	"convertDescription": "Convert a song to another streaming platform",
+	"noSourceFound": "The bot couldn't find an audio source for the song you requested. Please try again with a different platform or use one of these solutions:\n\n• Use files\n• Try another link (from another platform)\n• If this persists, create a ticket\n\nMore information about this issue can be found in our [documentation]({documentationLink})"
 }
