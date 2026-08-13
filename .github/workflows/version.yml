@@ -7,10 +7,10 @@ on:
 
 jobs:
   increment_version:
-    runs-on: ubuntu-latest
+    runs-on: docker
     steps:
-      - uses: actions/checkout@v3
-      
+      - uses: https://code.forgejo.org/actions/checkout@v4
+
       - name: Get current version
         id: get_version
         run: |
@@ -19,21 +19,21 @@ jobs:
           else
             CURRENT_VERSION=0
           fi
-          echo "current_version=$CURRENT_VERSION" >> $GITHUB_OUTPUT
+          echo "current_version=$CURRENT_VERSION" >> "$GITHUB_OUTPUT"
 
       - name: Increment version
         id: increment
         run: |
           NEW_VERSION=$(( ${{ steps.get_version.outputs.current_version }} + 1 ))
-          echo "new_version=$NEW_VERSION" >> $GITHUB_OUTPUT
+          echo "new_version=$NEW_VERSION" >> "$GITHUB_OUTPUT"
 
       - name: Update version file
         run: echo "${{ steps.increment.outputs.new_version }}" > ./version
 
       - name: Commit and push new version
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "forgejo-actions"
+          git config user.email "forgejo-actions@noreply.local"
           git add ./version
           git commit -m "ci: increment translation version to ${{ steps.increment.outputs.new_version }}"
           git push
