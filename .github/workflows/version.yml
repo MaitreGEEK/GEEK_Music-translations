@@ -7,9 +7,15 @@ on:
 
 jobs:
   increment_version:
-    runs-on: docker
+    runs-on: alpine-host
+    permissions:
+      contents: write
+
     steps:
-      - uses: https://code.forgejo.org/actions/checkout@v4
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.FORGEJO_TOKEN }}
 
       - name: Get current version
         id: get_version
@@ -32,10 +38,9 @@ jobs:
 
       - name: Commit and push new version
         run: |
-          git config user.name "forgejo-actions"
-          git config user.email "forgejo-actions@noreply.local"
+          git config user.name "Version Bot"
+          git config user.email "version-bot@maitregeek.eu"
+          git remote set-url origin "https://maitregeek:${{ secrets.FORGEJO_TOKEN }}@$(echo '${{ vars.REPO_HOST }}' | sed 's|https://||')/${{ github.repository }}.git"
           git add ./version
-          git commit -m "ci: increment translation version to ${{ steps.increment.outputs.new_version }}"
-          git push
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          git commit -m "ci: increment version to ${{ steps.increment.outputs.new_version }}"
+          git push origin HEAD:main
